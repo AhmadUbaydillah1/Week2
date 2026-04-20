@@ -34,10 +34,18 @@ public class produk {
         this.stock = stock;
     }
 
-    // public void tampilkanInfo() {
-    //     System.out.println("produk: " + nama);
-    //     System.out.println("produk: " + harga);
-    //     System.out.println("produk: " + stock);
-    //     System.out.println("----------");
-    //}
+    public void kurangiStok(int jumlah) {
+        if (jumlah >= stock) {
+            System.out.println("melebihi stok" + stock);
+        } else {
+            stock = stock - jumlah;
+        }
+    }
+        
+    public void tampilkanInfo() {
+        System.out.println("produk\t: " + nama);
+        System.out.println("harga\t: " + harga);
+        System.out.println("stock\t: " + stock);
+        System.out.println("----------");
+    }
 }
