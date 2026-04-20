@@ -8,7 +8,7 @@ public class produk {
     private int stock;
 
 
-    public produk(String nama, double harga, int stock, String kategori) {
+    public produk(String nama, double harga, int stock) {
         this.nama = nama;
         this.harga = harga;
         this.stock = stock;
