@@ -26,10 +26,18 @@ public class produk {
         return stock;
     }
 
-    public void tampilkanInfo() {
-        System.out.println("produk: " + nama);
-        System.out.println("produk: " + harga);
-        System.out.println("produk: " + stock);
-        System.out.println("----------");
+    public void setHarga(double harga){
+        this.harga = harga;
     }
+
+    public void setStock(int stock){
+        this.stock = stock;
+    }
+
+    // public void tampilkanInfo() {
+    //     System.out.println("produk: " + nama);
+    //     System.out.println("produk: " + harga);
+    //     System.out.println("produk: " + stock);
+    //     System.out.println("----------");
+    //}
 }
