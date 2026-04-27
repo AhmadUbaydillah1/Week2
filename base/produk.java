@@ -41,11 +41,25 @@ public class produk {
             stock = stock - jumlah;
         }
     }
-        
+    public double hitungTotalHarga(int jumlah) {
+        return harga * jumlah;
+    }  
+    
+    public void beli(int jumlahbeli) {
+        if (jumlahbeli <= 0) {
+            System.out.println("Jumlah beli harus lebih dari 0");
+        }
+        if (jumlahbeli > stock) {
+            System.out.println("stok" + nama + "tidak cukup tersisa" + stock);
+            return;
+        }
+        stock -= jumlahbeli;
+
+    }
     public void tampilkanInfo() {
         System.out.println("produk\t: " + nama);
         System.out.println("harga\t: " + harga);
         System.out.println("stock\t: " + stock);
-        System.out.println("----------");
+        System.out.println("---------------------");
     }
 }
